@@ -1,0 +1,6 @@
+{
+  "name": "Tina's Getränke",
+  "description": "Premium, modern web experience for Tina's Getränke delivery service and shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
